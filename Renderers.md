@@ -76,8 +76,23 @@ Option:            | Descriptions:                         | Available option(s)
 `-text`            | Message to be displayed               | Any valid text                     |
 `-xOffset`         | The x offset of the text              | positive or negative number        |
 `-yOffset`         | The y offset of the text              | positive or negative number        |
-`-size `           | Font-size                             | positive number (>= 1)             |
-`-font  `          | Type of font to be used               | Available font                     |
+`-size`            | Font-size                             | positive number (>= 1)             |
+`-font`            | Type of font to be used               | Available font                     |
 `-color`           | Font color                            | R, G and B value (ex: 255,255,255) |
 `-strokeColor`     | Color of stroke (outline)             | R, G and B value (ex: 255,255,255) |
 `-strokeThickness` | The thickness of the stroke (outline) | positive number (>= 0)             |
+
+## `COLOR`
+Usage:
+```yaml
+    configurable:
+      renderers:
+      - COLOR -color 255,0,0,0
+```
+Sets the color for the banner.  
+You can set a optional  `-permission`to let only specific groups/users see this color.
+
+Option:            | Descriptions:                         | Available option(s):               |
+------------------ | ------------------------------------- | ---------------------------------- |
+`-color`           | The color set as RGB or RGB value     | comma-seperated numbers from 0-255 |
+`-permission`      | The permission to see this color      | Any valid permission               |
